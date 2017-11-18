@@ -19,5 +19,4 @@ export default class HealthPotion extends Item {
     hoverInfo() {
         return "Effect: Heals for 25 HP";
     }
-
 }
