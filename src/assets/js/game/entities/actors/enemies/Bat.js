@@ -4,12 +4,7 @@
 import ROT from 'rot-js'
 import { StatelessAI } from '#/entities/actors/enemies/StatelessAI.js'
 import { getRandomInt, getItemsFromDropTable } from '#/utils/HelperFunctions.js'
-import { createSword, Sword } from '#/entities/items/weapons/Sword.js'
-import HealthPotion from '#/entities/items/potions/HealthPotion.js'
-import StrengthPotion from '#/entities/items/potions/StrengthPotion.js'
-import ManaPotion from '#/entities/items/potions/ManaPotion.js'
 import { Game } from '#/Game.js'
-import { SteelArrow } from '#/entities/items/weapons/ranged/ammo/Arrow.js'
 
 export default class Bat extends StatelessAI {
 	constructor(x, y, id) {
@@ -49,7 +44,8 @@ export default class Bat extends StatelessAI {
 				maxPlayerDist: 0,
 				ranged: false,
 				melee: true,
-				magic: false
+				magic: false,
+				wanders: true
 			}
 		)
 	}
